@@ -35,8 +35,7 @@
     <a class="btn main" data-p="/">📊 Lite</a>
     <a class="btn" data-p="/hub">🧭 מרכז הסוכנים</a>
     <a class="btn" data-p="/hub/skills">🧩 סקילים</a>
-    <a class="btn" data-p="/hub/adina">🌿 Hub של עדינה</a>
-    <a class="btn" data-p="/links">🔗 קישורים - עדינה, אתרים, קישורים קבועים</a>
+    <a class="btn" data-p="/links">🔗 קישורים - אתרים, קישורים קבועים</a>
     <a class="btn" data-p="/feed">📱 פיד</a>
     <p class="small"><a href="#" id="forget">להחליף קוד</a></p>
   </div>
@@ -54,7 +53,7 @@
   let base = '';
   const target = p => base + p + (p.includes('?') ? '&' : '?') + 'key=' + encodeURIComponent(store.get());
   const want = location.hash.replace('#', '');      // #hub, #feed, #skills, #links = jump straight there
-  const ROUTES = {hub:'/hub', skills:'/hub/skills', feed:'/feed', lite:'/', adina:'/hub/adina', links:'/links'};
+  const ROUTES = {hub:'/hub', skills:'/hub/skills', feed:'/feed', lite:'/', links:'/links'};
 
   function show() {
     const code = store.get();
